@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #ffdde1, #ee9ca7);
+      color: #222;
+    }
+    .card {
+      background: #fff;
+      padding: 24px 28px;
+      max-width: 420px;
+      width: 90%;
+      border-radius: 16px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.18);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "♥";
+      position: absolute;
+      font-size: 160px;
+      color: rgba(255,192,203,0.25);
+      top: -60px;
+      right: -20px;
+      transform: rotate(-20deg);
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 6px;
+      z-index: 1;
+      position: relative;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 18px;
+      color: #d6336c;
+      z-index: 1;
+      position: relative;
+    }
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      z-index: 1;
+      position: relative;
+    }
+    .signature {
+      font-style: italic;
+      font-size: 14px;
+      color: #555;
+      z-index: 1;
+      position: relative;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: #ff4b6e;
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      box-shadow: 0 8px 18px rgba(255,75,110,0.5);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      z-index: 1;
+      position: relative;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(255,75,110,0.6);
+    }
+    .small {
+      font-size: 11px;
+      margin-top: 8px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>PARA: Evelyn</h1>
+    <h2>DE: JOTA</h2>
+
+    <p>
+      Contigo he aprendido que el hogar no es un lugar, sino un abrazo,
+una risa compartida en el sofá,
+o el sonido de nuestras conversaciones mientras Tirma
+da vueltas por la casa con su energía infinita.
+
+Me encanta mirar atrás y ver todo lo que hemos vivido,
+pero lo que más me emociona es saber que cada día
+nuestro amor se hace más fuerte, más sólido, más nuestro.
+
+No es un amor perfecto, es mejor: es real, imperfecto y lleno de segundas oportunidades,
+de “lo siento”, de “gracias” y de “aquí estoy siempre contigo”
+    </p>
+
+    <p>
+     
+    </p>
+
+    <p class="signature">
+      Con todo mi amor,<br>
+      Jota
+    </p>
+
+    <a class="btn" href="sms:SU_NUMERO?&body=Escr%C3%ADbeme%20cuando%20termines%20de%20leer%20%3C3">
+      Escríbeme cuando termines de leer
+    </a>
+
+    <div class="small">
+      (Acercaste tu iPhone a una tarjeta mágica. Eso solo lo hacen las personas especiales.)
+    </div>
+  </div>
+</body>
+</html>
